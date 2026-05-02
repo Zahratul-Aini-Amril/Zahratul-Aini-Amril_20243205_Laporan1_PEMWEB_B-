@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Laporan Praktikum 1 Zahratul Aini Amril</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 class="title">Laporan Teori Pemrograman Web</h2>
+<div class="card">
+    <h3>1. Pertanyaan Seputar Tag</h3>
+    <ol type="a">
+        <li><b>Apa yang dimaksud dengan tag pada HTML?</b>
+            <p> 
+            Tag merupakan penanda awalan dan akhiran suatu elemen di HTML yang digunakan untuk memberi tahu browser bagaimana suatu konten akan ditampilkan. Tag ini berfungsi untuk membentuk struktur halaman web seperti membuat paragraf, judul, gambar, dan lain sebagainya.
+            </p>
+        </li>
+
+        <li><b>Apa itu pembuka dan penutup tag? Apakah hal tersebut terdapat pada semua jenis tag?</b>
+            <p>
+            Tag pembuka adalah tag yang digunakan untuk menandai awal suatu elemen, misalnya <code>&lt;p&gt;</code>.
+            Sedangkan tag penutup adalah tag yang digunakan untuk menandai akhir elemen tersebut, yang ditulis dengan tambahan tanda garis miring didalamnya, misalnya <code>&lt;/p&gt;</code>. 
+             Namun tidak semua tag dalam HTML memiliki pasangan penutup. Dalam HTML tag terbagi dalam 2 jenis tag utama, yaitu:
+            <br>
+             1) Tag berpasangan, tag ini memiliki pembuka dan penutup.
+            <br>Contohnya yaitu <code>&lt;p&gt;Ini adalah sebuah paragraf.&lt;/p&gt;</code>
+            <br>
+            2) Tag Tunggal (Empty Tags), tag ini tidak memiliki penutup dan langsung berdiri sendiri. Contohnya yaitu <code>&lt;br /&gt;</code> , untuk membuat baris baru dan <code>&lt;hr /&gt;</code>, untuk membuat garis pemisah.
+            </p>
+        </li>
+    </ol>
+</div>
+
+<div class="card">
+    <h3>2. Pertanyaan Seputar Element</h3>
+    <ol type="a">
+        <li><b>Apa yang dimaksud dengan element?</b>
+            <p>
+            Element dalam HTML adalah sebuah komponen yang menyusun dokumen HTML. Seacara singkat element merupakan satu kesatuan lengkap dalam HTML yang terdiri dari tag pembuka, isi, dan tag penutup.
+            </p>
+        </li>
+
+        <li><b>Apa yang dimaksud dengan tagname, attribute dan content pada element?</b>
+            <p>
+            Dalam sebuah element HTML terdapat beberapa komponen utama, yaitu:
+            <br>
+            1) Tagname, merupakan nama dari tag yang digunakan, seperti <code>p</code>, <code>h1</code>, atau <code>a</code>, yang menunjukkan jenis elemen tersebut.
+            <br>
+            2) Attribute, adalah informasi tambahan yang ditambahkan pada tag pembuka untuk memberikan fungsi atau keterangan tertentu, misalnya <code>href</code> pada link atau <code>src</code> pada gambar.
+            <br>
+            3) Content, adalah isi dari elemen itu sendiri, yang dapat berupa teks, gambar, maupun elemen HTML lainnya.
+            </p>
+        </li>
+
+        <li><b>Apakah elemen dapat ditumpuk? Apa yang terjadi bila demikian?</b>
+            <p>
+            Elemen dalam HTML bisa ditumpuk (nested), artinya satu elemen dapat berada di dalam elemen lainnya. Hal ini membuat struktur halaman menjadi lebih rapi dan memungkinkan beberapa fungsi digabungkan dalam satu bagian, misalnya teks tebal di dalam paragraf. Namun, penulisannya harus benar dan berurutan, karena jika susunannya salah, tampilan halaman bisa menjadi tidak sesuai atau menimbulkan error.
+            </p>
+        </li>
+    </ol>
+</div>
+
+<div class="card">
+    <h3>3. Pertanyaan Seputar Anchor</h3>
+    <ol type="a">
+        <li><b>Apa yang dimaksud dengan anchor?</b>
+            <p>
+            Anchor adalah tag <code>&lt;a&gt;</code> dalam HTML yang digunakan untuk membuat link atau tautan. Anchor dapat menghubungkan satu halaman ke halaman lain, baik dalam satu website maupun ke website lain di internet.
+            </p>
+        </li>
+
+        <li><b>Bagaimana caranya anchor dapat berfungsi, baik dari sisi pendefinisian ataupun pengaplikasiannya?</b>
+            <p>
+            Anchor dapat berfungsi dengan menggunakan atribut <code>href</code> yang berisi alamat tujuan link. Ketika pengguna mengklik link tersebut, browser akan secara otomatis membuka halaman yang dituju sesuai dengan alamat yang telah ditentukan. Dalam penggunaannya, anchor sering dimanfaatkan untuk navigasi antar halaman, mengarahkan ke situs eksternal, serta membuka halaman di tab baru dengan menambahkan atribut <code>target="_blank"</code>.
+            </p>
+        </li>
+    </ol>
+</div>
+
+<div class="card">
+    <h3>4. Pertanyaan Seputar Multimedia</h3>
+
+    <h4>A. Text</h4>
+    <b>1).Sebutkan tag yang dapat digunakan untuk memanipulasi konten teks pada HTML, serta jelaskan fungsinya secara singkat!</b>
+    <p>
+     Untuk memanipulasi tampilan teks pada HTML, terdapat beberapa tag yang umum digunakan, seperti <code>&lt;b&gt;</code> untuk menampilkan teks tebal, <code>&lt;i&gt;</code> untuk teks miring, <code>&lt;u&gt;</code> untuk garis bawah, <code>&lt;mark&gt;</code> untuk menyorot teks, serta <code>&lt;sup&gt;</code> dan <code>&lt;sub&gt;</code> untuk menampilkan pangkat dan indeks. Tag-tag ini berfungsi untuk mengubah tampilan atau penekanan pada teks.
+    </p>
+    <br>
+    <b>2).Sebutkan tag yang dapat digunakan untuk memanipulasi struktur konten teks pada html!</b>
+    <p>
+    Selain itu, terdapat juga tag yang digunakan untuk mengatur struktur teks, seperti <code>&lt;h1&gt;</code> hingga <code>&lt;h6&gt;</code> untuk judul, <code>&lt;p&gt;</code> untuk paragraf, <code>&lt;br&gt;</code> untuk membuat baris baru, dan <code>&lt;hr&gt;</code> untuk menambahkan garis pemisah. Tag ini membantu menyusun konten agar lebih terstruktur dan mudah dibaca.
+    </p>
+   
+
+    <h4>B. Image</h4>
+    <b>3).Apabila sebuah tag image tidak menampilkan gambar sebagaimana seharusnya, apa saja yang mungkin menyebabkan hal tersebut?</b>
+    <p>
+    Jika sebuah gambar tidak tampil sebagaimana mestinya, hal tersebut biasanya disebabkan oleh beberapa faktor, seperti kesalahan penulisan path atau alamat gambar, nama file yang tidak sesuai, file gambar yang tidak tersedia di folder yang dituju, atau kesalahan dalam penulisan atribut src.
+    </p>
+    <br>
+    <b>4).Apabila ternyata ada teks yang menggantikan gambar tersebut, apa yang sebenarnya terjadi?</b>
+    <p>
+    Teks alternatif (alt text) adalah atribut pada tag <code>&lt;img&gt;</code> yang berfungsi sebagai deskripsi gambar. Jika gambar tidak dapat ditampilkan, maka browser akan menampilkan teks tersebut sebagai penggantinya. Selain itu, alt text juga membantu aksesibilitas dan SEO.
+    </p>
+
+    <h4>C. Audio</h4>
+    <b>5).Bagaimana caranya untuk kita dapat memasukkan audio source dari web (non-lokal)?</b>
+    <p>
+    Untuk memasukkan audio dari sumber online (non-lokal) dapat menggunakan tag <code>&lt;audio&gt;</code> dengan menambahkan elemen <code>&lt;source&gt;</code> yang berisi URL audio tersebut dan biasanya juga menambahkan atribut <code>controls</code> agar pengguna dapat mengontrol pemutaran audio, seperti play, pause, dan volume.
+    </p>
+
+    <h4>D. Video</h4>
+    <b>6).Apa yang biasanya terjadi apabila atribut autoplay pada tag video tidak berjalan? Apa yang anda harus lakukan sehingga atribut tersebut dapat berfungsi dengan semestinya?</b>
+    <p>
+    Ketika atribut autoplay pada vidio tiktok tidak berjalan, biasanya hal ini disebabkan oleh kebijakan browser yang membatasi pemutaran otomatis demi kenyamanan pengguna. Akibatnya vidio tidak langsung diputar saat halaman dibuka. Agar autoplay dapat berfungsi, biasanya perlu ditambahkan atribut muted, karena sebagian besar browser hanya mengizinkan, autoplay pada vidio yang tidak memiliki suara. Selain itu, penggunaan atribut seperti controls juga dapat membantu pengguna dalam mengontrol pemutaran vidio.
+    </p>
+</div>
+
+<!-- ======= FORM =========== -->
+
+<div class="form-container">
+    <h3>Form Data Diri</h3>
+
+    <form action="success.html">
+        <table>
+            <tr>
+                <td>Nama</td>
+                <td><input type="text" required></td>
+            </tr>
+            <tr>
+                <td>NIM</td>
+                <td><input type="text" maxlength="10" pattern="[0-9]+" required></td>
+            </tr>
+            <tr>
+                <td>Tanggal</td>
+                <td><input type="date" required></td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <button type="submit" class="btn">Kirim</button>
+                </td>
+            </tr>
+        </table>
+    </form>
+</div>
+
+<footer class="footer">
+    <p>Created by Zahratul Aini Amril © 2026</p>
+</footer>
+
+</body>
+</html>
